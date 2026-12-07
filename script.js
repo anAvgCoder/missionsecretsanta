@@ -134,3 +134,64 @@ function renderList({ emoji, title, about, link, open }) {
   item.append(badge, body);
   return item;
 }
+
+// Gifts that have been bought drift down the left side of the home page.
+// They come from purchases.txt, one per line:
+//   picture | gift | who it's for
+document.addEventListener("DOMContentLoaded", showGifted);
+
+function showGifted() {
+  if (!document.querySelector(".home")) return;
+
+  fetch("purchases.txt", { cache: "no-cache" })
+    .then((response) => (response.ok ? response.text() : ""))
+    .catch(() => "")
+    .then((text) => {
+      const gifts = text
+        .split(/\r?\n/)
+        .map((line) => line.trim())
+        .filter((line) => line && !line.startsWith("#") && line.includes("|"))
+        .map((line) => {
+          const [picture = "", name = "", recipient = ""] = line.split("|").map((part) => part.trim());
+          return { picture, name, recipient };
+        });
+      if (gifts.length === 0) return;
+
+      const rail = document.createElement("aside");
+      rail.className = "gifted";
+      rail.setAttribute("aria-label", "Recently gifted");
+      rail.innerHTML = `
+        <p class="gifted-title">Recently gifted</p>
+        <p class="gifted-note">New purchases may take a little while to show up here.</p>
+        <div class="gifted-window"><div class="gifted-track"></div></div>`;
+
+      // Repeat the gifts so one loop is taller than the window, then stack two
+      // copies of that loop. The track slides down by one copy and starts over.
+      const loop = [];
+      while (loop.length < 6) loop.push(...gifts);
+      const track = rail.querySelector(".gifted-track");
+      [...loop, ...loop].forEach((gift, i) => {
+        const card = renderGift(gift);
+        if (i >= gifts.length) card.setAttribute("aria-hidden", "true");
+        track.appendChild(card);
+      });
+      track.style.setProperty("--gifted-duration", `${loop.length * 6}s`);
+
+      document.body.appendChild(rail);
+    });
+}
+
+function renderGift({ picture, name, recipient }) {
+  const item = document.createElement("div");
+  item.className = "gift";
+  item.innerHTML = `
+    <div class="gift-card">
+      <div class="gift-pic"><img alt="" /></div>
+      <p class="gift-name"></p>
+      <p class="gift-for"></p>
+    </div>`;
+  item.querySelector("img").src = picture;
+  item.querySelector(".gift-name").textContent = name;
+  item.querySelector(".gift-for").textContent = recipient;
+  return item;
+}
