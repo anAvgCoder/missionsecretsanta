@@ -179,6 +179,132 @@ body.fit main {
   }
 }
 
+/* ---------- Recently gifted (home page, drifts down the left side) ---------- */
+
+.gifted {
+  position: fixed;
+  top: 96px;
+  bottom: 20px;
+  left: clamp(16px, 3vw, 56px);
+  width: 150px;
+  z-index: 0;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+}
+
+.gifted-title {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+
+.gifted-note {
+  margin: 2px 0 10px;
+  font-size: 0.72rem;
+  line-height: 1.35;
+  color: var(--muted);
+}
+
+.gifted-window {
+  flex: 1;
+  min-height: 0;
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 10%, #000 90%, transparent);
+  mask-image: linear-gradient(to bottom, transparent, #000 10%, #000 90%, transparent);
+}
+
+.gifted-track {
+  animation: gifted-drift var(--gifted-duration, 36s) linear infinite;
+}
+
+.gifted:hover .gifted-track {
+  animation-play-state: paused;
+}
+
+.gift {
+  padding-bottom: 16px;
+}
+
+.gift-card {
+  padding: 8px 8px 10px;
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+}
+
+.gift-pic {
+  position: relative;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.gift-pic img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+/* Ribbon across the middle of the picture (it also covers Amazon's "Purchased" bar). */
+.gift-pic::after {
+  content: "Gifted ✓";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 36%;
+  height: 28%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--berry);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.gift-name {
+  margin: 8px 0 2px;
+  font-family: var(--serif);
+  font-size: 0.9rem;
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+.gift-for {
+  margin: 0;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--pine);
+}
+
+@keyframes gifted-drift {
+  from {
+    transform: translateY(-50%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gifted-track {
+    animation: none;
+  }
+}
+
+/* Only where there's room beside the page content. */
+@media (max-width: 1179px), (max-height: 560px) {
+  .gifted {
+    display: none;
+  }
+}
+
 /* ---------- Type ---------- */
 
 h1,
