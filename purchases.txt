@@ -1,0 +1,7 @@
+# Gifts that have been bought, newest first. One per line:
+#   picture | gift | who it's for
+# Pictures go in assets/gifts/. The home page shows these drifting down the left side.
+
+assets/gifts/seahorse.webp|Soothe & Glow Seahorse|Girl, Age 1 month
+assets/gifts/sophie-giraffe.webp|Sophie la girafe Teether|Girl, Age 4 months
+assets/gifts/tummy-time-mirror.webp|Tummy Time Mirror|Girl, Age 2 months
