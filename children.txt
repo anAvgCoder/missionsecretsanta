@@ -5,13 +5,23 @@
 # While this file has no lists, the Wish lists page shows a "lists are on their way" note.
 # Last year's lists are saved in archive/children-2025.txt.
 
-🎁|Girl, Age 1 month|I would love soft, soothing baby toys.|https://www.amazon.com/registries/gl/guest-view/3PN206DFL00NI|purchased
-🎄|Girl, Age 2 months|I would love tummy-time and sensory toys.|https://www.amazon.com/registries/gl/guest-view/I5937L97VDRQ|purchased
-⭐|Girl, Age 4 months|I would love teethers and rattles.|https://www.amazon.com/registries/gl/guest-view/2RBCJTROEEEM1|purchased
-🎁|Boy, Age 4 months|I would love musical baby toys.|https://www.amazon.com/registries/gl/guest-view/13F21VMK62TRG|available
-🎄|Boy, Age 9 months|I would love a play mat for crawling and playing.|https://www.amazon.com/registries/gl/guest-view/1OOCNYOPJM1OV|available
-⭐|Boy, Age 11 months|I would love learn-and-play toys.|https://www.amazon.com/registries/gl/guest-view/1DGPSGF84V12Y|purchased
-🎁|Boy, Age 1|I would love an activity walker.|https://www.amazon.com/registries/gl/guest-view/1NMT0E41W43EG|available
-🎄|Girl, Age 1|I would love a learn-and-play walker.|https://www.amazon.com/registries/gl/guest-view/BC72LDS3DJI4|available
-⭐|Boy, Age 2|I would love sing-along and music toys.|https://www.amazon.com/registries/gl/guest-view/16Y7PYXXSBW9|purchased
-🎁|Girl, Age 2|I would love sing-along toys.|https://www.amazon.com/registries/gl/guest-view/2877ZAE5FT4IY|available
+🎁|Girl, Age 1 month|I'm brand new to the world, and soft, cuddly toys help me feel cozy.|https://www.amazon.com/registries/gl/guest-view/3PN206DFL00NI|purchased
+🎄|Girl, Age 2 months|I'm starting to notice bright colors and fun sounds all around me.|https://www.amazon.com/registries/gl/guest-view/I5937L97VDRQ|purchased
+⭐|Girl, Age 4 months|I love shaking rattles and chewing on my teethers.|https://www.amazon.com/registries/gl/guest-view/2RBCJTROEEEM1|purchased
+🎁|Boy, Age 4 months|I light up when I hear music and jingly sounds.|https://www.amazon.com/registries/gl/guest-view/13F21VMK62TRG|available
+🎄|Boy, Age 9 months|I'm learning to crawl and love exploring on the floor.|https://www.amazon.com/registries/gl/guest-view/1OOCNYOPJM1OV|available
+⭐|Boy, Age 11 months|I love pushing buttons to see what happens.|https://www.amazon.com/registries/gl/guest-view/1DGPSGF84V12Y|purchased
+🎁|Boy, Age 1|I'm working on my first steps and want something to push around.|https://www.amazon.com/registries/gl/guest-view/1NMT0E41W43EG|available
+🎄|Girl, Age 1|I'm learning to walk and love toys that teach me something new.|https://www.amazon.com/registries/gl/guest-view/BC72LDS3DJI4|available
+⭐|Boy, Age 2|I love to sing along and dance to music.|https://www.amazon.com/registries/gl/guest-view/16Y7PYXXSBW9|purchased
+🎁|Girl, Age 2|Singing songs is my favorite thing to do.|https://www.amazon.com/registries/gl/guest-view/2877ZAE5FT4IY|available
+🎄|Girl, Age 3|I love playing pretend and learning new things.|https://www.amazon.com/registries/gl/guest-view/28VBFZJO1VPQG|available
+⭐|Boy, Age 3|I like watching Paw Patrol.|https://www.amazon.com/registries/gl/guest-view/3NKQ6GZNOJ9LS|available
+🎁|Girl, Age 4|I like watching Bluey.|https://www.amazon.com/registries/gl/guest-view/36MRBQ71FRLMA|available
+🎄|Boy, Age 4|I like toys that make me think and figure things out.|https://www.amazon.com/registries/gl/guest-view/28VV647DVXZGQ|available
+⭐|Girl, Age 5|I love playing with Barbie.|https://www.amazon.com/registries/gl/guest-view/1AMFF84NS7SXM|available
+🎁|Boy, Age 5|Spider-Man is my favorite superhero.|https://www.amazon.com/registries/gl/guest-view/G2XFGGU6GED9|available
+🎄|Girl, Age 6|I love having tea parties.|https://www.amazon.com/registries/gl/guest-view/NLDE4LVHRYU4|available
+⭐|Boy, Age 6|I love racing Hot Wheels cars.|https://www.amazon.com/registries/gl/guest-view/K5GIWFCY4TLG|available
+🎁|Boy, Age 7|I love monster trucks.|https://www.amazon.com/registries/gl/guest-view/ZLQRC7NY0ZV9|available
+🎄|Girl, Age 7|I love making crafts and art projects.|https://www.amazon.com/registries/gl/guest-view/1Y7CEHDSZBOEN|available
