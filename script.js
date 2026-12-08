@@ -1,6 +1,6 @@
 // ---- Fundraising progress: update these two numbers as donations come in ----
 const GOAL = 1000;
-const RAISED = 59; // seahorse $19 + tummy mirror $17 + Sophie teether $23 (rounded up for tax)
+const RAISED = 119; // seahorse $19 + tummy mirror $17 + Sophie teether $23 + DJ table $30 + activity table $30 (rounded up for tax)
 
 // How many kids the Mission gave us. Until children.txt has this many lists,
 // the wish-list page shows a "more lists are on the way" note.
