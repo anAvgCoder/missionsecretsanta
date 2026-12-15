@@ -897,3 +897,120 @@ body.fit .footer .wrap {
     padding: 40px 0 28px;
   }
 }
+
+/* ---------- Wish spotlight (top of the wish lists page) ---------- */
+
+.spotlight {
+  margin: 0 0 36px;
+}
+
+.spotlight-card {
+  display: grid;
+  grid-template-columns: 64px 1fr auto;
+  align-items: center;
+  gap: 20px;
+  padding: 26px 28px;
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-left: 4px solid var(--berry);
+  border-radius: 6px;
+}
+
+.spotlight-card.is-in {
+  animation: spotlight-in 0.6s ease;
+}
+
+.spotlight-emoji {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--paper-deep);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  line-height: 1;
+}
+
+.spotlight-quote {
+  margin: 0;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(1.15rem, 2.2vw, 1.45rem);
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+.spotlight-who {
+  margin: 8px 0 0;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--pine);
+}
+
+.spotlight-link {
+  white-space: nowrap;
+}
+
+.spotlight-timer {
+  height: 3px;
+  margin-top: 8px;
+  background: var(--paper-deep);
+  border-radius: 2px;
+  overflow: hidden;
+}
+
+.spotlight-timer span {
+  display: block;
+  height: 100%;
+  background: var(--gold);
+  transform-origin: left;
+  animation: spotlight-countdown var(--spotlight-seconds, 10s) linear;
+}
+
+@keyframes spotlight-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes spotlight-countdown {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@media (max-width: 640px) {
+  .spotlight-card {
+    grid-template-columns: 48px 1fr;
+    padding: 20px;
+  }
+
+  .spotlight-emoji {
+    width: 48px;
+    height: 48px;
+    font-size: 24px;
+  }
+
+  .spotlight-link {
+    grid-column: 1 / -1;
+    text-align: center;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spotlight-card.is-in,
+  .spotlight-timer span {
+    animation: none;
+  }
+}
