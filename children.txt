@@ -5,23 +5,33 @@
 # While this file has no lists, the Wish lists page shows a "lists are on their way" note.
 # Last year's lists are saved in archive/children-2025.txt.
 
-🎁|Girl, Age 1 month|I'm brand new to the world, and soft, cuddly toys help me feel cozy.|https://www.amazon.com/registries/gl/guest-view/3PN206DFL00NI|purchased
-🎄|Girl, Age 2 months|I'm starting to notice bright colors and fun sounds all around me.|https://www.amazon.com/registries/gl/guest-view/I5937L97VDRQ|purchased
-⭐|Girl, Age 4 months|I love shaking rattles and chewing on my teethers.|https://www.amazon.com/registries/gl/guest-view/2RBCJTROEEEM1|purchased
-🎁|Boy, Age 4 months|I light up when I hear music and jingly sounds.|https://www.amazon.com/registries/gl/guest-view/13F21VMK62TRG|purchased
-🎄|Boy, Age 9 months|I'm learning to crawl and love exploring on the floor.|https://www.amazon.com/registries/gl/guest-view/1OOCNYOPJM1OV|purchased
-⭐|Boy, Age 11 months|I love pushing buttons to see what happens.|https://www.amazon.com/registries/gl/guest-view/1DGPSGF84V12Y|purchased
-🎁|Boy, Age 1|I'm working on my first steps and want something to push around.|https://www.amazon.com/registries/gl/guest-view/1NMT0E41W43EG|purchased
-🎄|Girl, Age 1|I'm learning to walk and love toys that teach me something new.|https://www.amazon.com/registries/gl/guest-view/BC72LDS3DJI4|purchased
-⭐|Boy, Age 2|I love to sing along and dance to music.|https://www.amazon.com/registries/gl/guest-view/16Y7PYXXSBW9|purchased
-🎁|Girl, Age 2|Singing songs is my favorite thing to do.|https://www.amazon.com/registries/gl/guest-view/2877ZAE5FT4IY|purchased
-🎄|Girl, Age 3|I love playing pretend and learning new things.|https://www.amazon.com/registries/gl/guest-view/28VBFZJO1VPQG|purchased
-⭐|Boy, Age 3|I like watching Paw Patrol.|https://www.amazon.com/registries/gl/guest-view/3NKQ6GZNOJ9LS|purchased
-🎁|Girl, Age 4|I like watching Bluey.|https://www.amazon.com/registries/gl/guest-view/36MRBQ71FRLMA|purchased
-🎄|Boy, Age 4|I like toys that make me think and figure things out.|https://www.amazon.com/registries/gl/guest-view/28VV647DVXZGQ|purchased
-⭐|Girl, Age 5|I love playing with Barbie.|https://www.amazon.com/registries/gl/guest-view/1AMFF84NS7SXM|purchased
-🎁|Boy, Age 5|Spider-Man is my favorite superhero.|https://www.amazon.com/registries/gl/guest-view/G2XFGGU6GED9|purchased
-🎄|Girl, Age 6|I love having tea parties.|https://www.amazon.com/registries/gl/guest-view/NLDE4LVHRYU4|purchased
-⭐|Boy, Age 6|I love racing Hot Wheels cars.|https://www.amazon.com/registries/gl/guest-view/K5GIWFCY4TLG|purchased
-🎁|Boy, Age 7|I love monster trucks.|https://www.amazon.com/registries/gl/guest-view/ZLQRC7NY0ZV9|purchased
-🎄|Girl, Age 7|I love making crafts and art projects.|https://www.amazon.com/registries/gl/guest-view/1Y7CEHDSZBOEN|purchased
+🎁|Girl, Age 1 month|I'm brand new to the world, and something soft to snuggle would help me feel safe and cozy.|https://www.amazon.com/registries/gl/guest-view/3PN206DFL00NI|purchased
+🎄|Girl, Age 2 months|I'm just starting to notice colors and sounds, and I'd love something bright to discover during tummy time.|https://www.amazon.com/registries/gl/guest-view/I5937L97VDRQ|purchased
+⭐|Girl, Age 4 months|My first teeth are on their way, and a teether and rattle would make my days a little happier.|https://www.amazon.com/registries/gl/guest-view/2RBCJTROEEEM1|purchased
+🎁|Boy, Age 4 months|I light up every time I hear music, and I'd love a toy that plays along with me.|https://www.amazon.com/registries/gl/guest-view/13F21VMK62TRG|purchased
+🎄|Boy, Age 9 months|I'm learning to crawl, and I'd love a soft play mat where I can explore and stretch out.|https://www.amazon.com/registries/gl/guest-view/1OOCNYOPJM1OV|purchased
+⭐|Boy, Age 11 months|I love pushing buttons to see what happens, and I'd love a toy that teaches me something new every time.|https://www.amazon.com/registries/gl/guest-view/1DGPSGF84V12Y|purchased
+🎁|Boy, Age 1|I'm working on my very first steps, and I'd love a walker to help me find my feet.|https://www.amazon.com/registries/gl/guest-view/1NMT0E41W43EG|purchased
+🎄|Girl, Age 1|I'm learning to walk, and I'd love a toy that walks with me and teaches me along the way.|https://www.amazon.com/registries/gl/guest-view/BC72LDS3DJI4|purchased
+⭐|Boy, Age 2|I love to sing and dance, and I'd love a music toy so I can put on shows for my family.|https://www.amazon.com/registries/gl/guest-view/16Y7PYXXSBW9|purchased
+🎁|Girl, Age 2|Singing songs is my favorite thing, and I'd love a toy I can sing along with every day.|https://www.amazon.com/registries/gl/guest-view/2877ZAE5FT4IY|purchased
+🎄|Girl, Age 3|I love playing pretend shop, and I'd love a toy where I can play and learn at the same time.|https://www.amazon.com/registries/gl/guest-view/28VBFZJO1VPQG|purchased
+⭐|Boy, Age 3|I love watching Paw Patrol, and I'd love to go on rescue missions with the pups.|https://www.amazon.com/registries/gl/guest-view/3NKQ6GZNOJ9LS|purchased
+🎁|Girl, Age 4|I love watching Bluey, and I'd love to act out my favorite episodes with her family.|https://www.amazon.com/registries/gl/guest-view/36MRBQ71FRLMA|purchased
+🎄|Boy, Age 4|I love figuring out how things work, and I'd love a toy that makes my brain think.|https://www.amazon.com/registries/gl/guest-view/28VV647DVXZGQ|purchased
+⭐|Girl, Age 5|I love playing with Barbie, and I'd love a new doll to go on adventures with.|https://www.amazon.com/registries/gl/guest-view/1AMFF84NS7SXM|purchased
+🎁|Boy, Age 5|Spider-Man is my hero, and I'd love to save the day with him and his friends.|https://www.amazon.com/registries/gl/guest-view/G2XFGGU6GED9|purchased
+🎄|Girl, Age 6|I love having tea parties, and I'd love a real tea set to share with my friends.|https://www.amazon.com/registries/gl/guest-view/NLDE4LVHRYU4|purchased
+⭐|Boy, Age 6|I love racing cars, and I'd love a track where my cars can do loops and jumps.|https://www.amazon.com/registries/gl/guest-view/K5GIWFCY4TLG|purchased
+🎁|Boy, Age 7|I love monster trucks, and I'd love to race and crash them with my friends.|https://www.amazon.com/registries/gl/guest-view/ZLQRC7NY0ZV9|purchased
+🎄|Girl, Age 7|I love making art, and I'd love craft supplies to make presents for the people I love.|https://www.amazon.com/registries/gl/guest-view/1Y7CEHDSZBOEN|purchased
+⭐|Boy, Age 8|I love the surprise of opening something new, and I'd love some blind boxes to start my own collection.|https://www.amazon.com/registries/gl/guest-view/3LZPGPP31ZHL5|available
+🎁|Girl, Age 8|I'd love a Squishmallow to hug at night and keep me company.|https://www.amazon.com/registries/gl/guest-view/24FWFREBR7ZJQ|available
+🎄|Girl, Age 8|I love to draw, and I'd love my own sketchbook and colored pencils to fill with my ideas.|https://www.amazon.com/registries/gl/guest-view/3DJZHQZ03P1PS|available
+⭐|Boy, Age 8|I'd love a remote control car that flips and spins so I can race it with my friends.|https://www.amazon.com/registries/gl/guest-view/3QP10YYOY6Z9M|available
+🎁|Boy, Age 9|I love building with Legos, and I'd love a new set to make something amazing.|https://www.amazon.com/registries/gl/guest-view/1Y7JZL8QJMY8C|available
+🎄|Girl, Age 9|I'd love a pet of my own to take care of and play with every day.|https://www.amazon.com/registries/gl/guest-view/1HYTFSOS6LFPN|available
+⭐|Girl, Age 9|I'd love a soft Jellycat friend to cuddle whenever I need a little comfort.|https://www.amazon.com/registries/gl/guest-view/S70HR4JLJARN|available
+🎁|Boy, Age 9|I would like to play Nerf with my friends.|https://www.amazon.com/registries/gl/guest-view/28BT5XD574ZFD|available
+🎄|Girl, Age 10|I love building things, and I'd love a Lego set I can turn into something new again and again.|https://www.amazon.com/registries/gl/guest-view/2RPAC4ADCKXK3|available
+⭐|Girl, Age 10|I love trying new hairstyles, and I'd love some cute clips and scrunchies to feel extra confident.|https://www.amazon.com/registries/gl/guest-view/HLUTDGCRZXX0|available
