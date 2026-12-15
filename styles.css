@@ -1018,18 +1018,76 @@ body.fit .footer .wrap {
 /* ---------- Matched gifts ---------- */
 
 .matched {
-  margin-top: 64px;
-  padding-top: 36px;
-  border-top: 2px solid var(--ink);
+  margin: -16px 0 32px;
   scroll-margin-top: 24px;
 }
 
-.matched h2 {
-  font-size: clamp(1.6rem, 3vw, 2.1rem);
+.matched-head {
+  margin: 0 0 10px;
+  font-size: 0.9rem;
+  color: var(--ink-soft);
 }
 
-.matched-lede {
-  max-width: var(--measure);
-  margin: 12px 0 28px;
-  color: var(--ink-soft);
+.matched-head .eyebrow {
+  display: inline;
+  margin: 0 8px 0 0;
+}
+
+.matched-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.matched-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 14px;
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  color: inherit;
+  text-decoration: none;
+  transition: border-color 0.18s ease;
+}
+
+.matched-card:hover {
+  border-color: #cdbfa9;
+}
+
+.matched-emoji {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--paper-deep);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.matched-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+
+.matched-text strong {
+  font-size: 1rem;
+}
+
+.matched-text span {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--pine);
+}
+
+@media (max-width: 640px) {
+  .matched-row {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
 }
