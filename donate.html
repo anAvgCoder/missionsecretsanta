@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Libre+Franklin:wght@400;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261215b" />
+  <link rel="stylesheet" href="styles.css?v=20261215c" />
   <script src="script.js?v=20261215" defer></script>
 </head>
 <body>
@@ -31,10 +31,31 @@
         <p class="lede">
           Choose a list, order from it on Amazon, and the gift ships straight to the Mission.
           Lists marked sponsored already have a Secret Santa. It can take up to a day for a list
-          to show as sponsored. Want to give to an age group instead? See the
-          <a href="#matched">matched gift lists</a> below.
+          to show as sponsored. Want to give to an age group instead? Pick one of the
+          <a href="#matched">matched gift lists</a>.
         </p>
       </header>
+
+      <section id="matched" class="matched" aria-labelledby="matched-title">
+        <p class="matched-head">
+          <span id="matched-title" class="eyebrow">Matched gifts</span>
+          Buy any gift from an age group’s list, and the Mission will match it with a child who needs it.
+        </p>
+        <div class="matched-row">
+          <a class="matched-card" href="https://www.amazon.com/registries/gl/guest-view/1JZNIYBIGT53B" target="_blank" rel="noopener">
+            <span class="matched-emoji" aria-hidden="true">🧸</span>
+            <span class="matched-text"><strong>Ages 0–5</strong><span>10 gifts · View list →</span></span>
+          </a>
+          <a class="matched-card" href="https://www.amazon.com/registries/gl/guest-view/1CWPJAINAZERR" target="_blank" rel="noopener">
+            <span class="matched-emoji" aria-hidden="true">🧩</span>
+            <span class="matched-text"><strong>Ages 6–11</strong><span>10 gifts · View list →</span></span>
+          </a>
+          <a class="matched-card" href="https://www.amazon.com/registries/gl/guest-view/36GR1RUXDHWXM" target="_blank" rel="noopener">
+            <span class="matched-emoji" aria-hidden="true">🎧</span>
+            <span class="matched-text"><strong>Ages 12–17</strong><span>10 gifts · View list →</span></span>
+          </a>
+        </div>
+      </section>
 
       <div id="wish-lists" class="list-grid" aria-live="polite"></div>
 
@@ -49,50 +70,6 @@
           post them here as soon as they arrive, so check back soon.
         </p>
       </div>
-
-      <section id="matched" class="matched" aria-labelledby="matched-title">
-        <span class="eyebrow">Matched gifts</span>
-        <h2 id="matched-title">Give to any child in an age group</h2>
-        <p class="matched-lede">
-          Each of these lists holds 10 gifts picked for an age group. Buy any gift from one, and
-          the Mission will match it with a child or teen who needs it.
-        </p>
-        <div class="list-grid">
-          <article class="wish">
-            <div class="wish-emoji" aria-hidden="true">🧸</div>
-            <div class="wish-body">
-              <h3>Ages 0–5</h3>
-              <p>Toys for babies, toddlers and preschoolers, like big building blocks, a talking puppy, a shape sorter and first-word books.</p>
-              <div class="wish-foot">
-                <span class="tag">10 gifts</span>
-                <a href="https://www.amazon.com/registries/gl/guest-view/1JZNIYBIGT53B" target="_blank" rel="noopener">View gift list →</a>
-              </div>
-            </div>
-          </article>
-          <article class="wish">
-            <div class="wish-emoji" aria-hidden="true">🧩</div>
-            <div class="wish-body">
-              <h3>Ages 6–11</h3>
-              <p>Gifts for kids who love to build, make and play, like LEGO, Snap Circuits, an art case and a Nerf blaster.</p>
-              <div class="wish-foot">
-                <span class="tag">10 gifts</span>
-                <a href="https://www.amazon.com/registries/gl/guest-view/1CWPJAINAZERR" target="_blank" rel="noopener">View gift list →</a>
-              </div>
-            </div>
-          </article>
-          <article class="wish">
-            <div class="wish-emoji" aria-hidden="true">🎧</div>
-            <div class="wish-body">
-              <h3>Ages 12–17</h3>
-              <p>Things teens use every day, like earbuds, a portable charger, a speaker, a water bottle and a cozy blanket.</p>
-              <div class="wish-foot">
-                <span class="tag">10 gifts</span>
-                <a href="https://www.amazon.com/registries/gl/guest-view/36GR1RUXDHWXM" target="_blank" rel="noopener">View gift list →</a>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
     </div>
   </main>
 
