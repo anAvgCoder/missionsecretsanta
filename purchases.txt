@@ -1,9 +1,26 @@
 # Gifts that have been bought, newest first. One per line:
-#   picture | gift | who it's for
+#   picture | gift | who it's for | price
 # Pictures go in assets/gifts/. The home page shows these drifting down the left side.
+# Price is the regular (not sale) price, rounded up to the next dollar for tax.
+# RAISED in script.js is the total of these prices.
 
-assets/gifts/dj-table.webp|Laugh & Learn DJ Table|Boy, Age 11 months
-assets/gifts/musical-activity-table.webp|Musical Activity Table|Boy, Age 2
-assets/gifts/seahorse.webp|Soothe & Glow Seahorse|Girl, Age 1 month
-assets/gifts/sophie-giraffe.webp|Sophie la girafe Teether|Girl, Age 4 months
-assets/gifts/tummy-time-mirror.webp|Tummy Time Mirror|Girl, Age 2 months
+assets/gifts/spidey-vehicle.webp|Spidey and His Amazing Friends Vehicle|Boy, Age 5|32
+assets/gifts/barbie-care-bears.webp|Barbie Cutie Reveal Care Bears Doll|Girl, Age 5|27
+assets/gifts/race-track.webp|Race Track Car Set|Boy, Age 6|32
+assets/gifts/monster-jam.webp|Monster Jam 4-Pack|Boy, Age 7|30
+assets/gifts/arts-crafts-vault.webp|Arts and Crafts Vault|Girl, Age 7|44
+assets/gifts/bluey-figures.webp|Bluey Figure 4-Pack|Girl, Age 4|15
+assets/gifts/robot-mouse.webp|Code and Go Robot Mouse|Boy, Age 4|40
+assets/gifts/tea-set.webp|Tea Party Set|Girl, Age 6|41
+assets/gifts/leapfrog-alphabet-zoo.webp|LeapFrog Spin and Sing Alphabet Zoo|Girl, Age 1|24
+assets/gifts/paw-patrol-set.webp|PAW Patrol Pup Squad Playset|Boy, Age 3|33
+assets/gifts/ice-cream-counter.webp|Ice Cream Counter Playset|Girl, Age 3|39
+assets/gifts/ms-rachel-boombox.webp|Ms Rachel Boombox|Girl, Age 2|30
+assets/gifts/baby-play-gym.webp|Baby Play Gym|Boy, Age 9 months|40
+assets/gifts/vtech-walker.webp|VTech Sit-to-Stand Walker|Boy, Age 1|48
+assets/gifts/piano-mat.webp|Piano Play Mat|Boy, Age 4 months|27
+assets/gifts/dj-table.webp|Laugh & Learn DJ Table|Boy, Age 11 months|30
+assets/gifts/musical-activity-table.webp|Musical Activity Table|Boy, Age 2|30
+assets/gifts/seahorse.webp|Soothe & Glow Seahorse|Girl, Age 1 month|19
+assets/gifts/sophie-giraffe.webp|Sophie la girafe Teether|Girl, Age 4 months|23
+assets/gifts/tummy-time-mirror.webp|Tummy Time Mirror|Girl, Age 2 months|17
