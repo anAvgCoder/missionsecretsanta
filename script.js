@@ -92,6 +92,7 @@ function loadWishLists() {
       // Open lists first, keeping the file's order within each group.
       lists.sort((a, b) => Number(b.open) - Number(a.open));
       lists.forEach((list) => grid.appendChild(renderList(list)));
+      showSpotlight(lists.filter((list) => list.open));
 
       const more = document.getElementById("wish-more");
       if (more && lists.length < EXPECTED_LISTS) more.hidden = false;
@@ -194,4 +195,56 @@ function renderGift({ picture, name, recipient }) {
   item.querySelector(".gift-name").textContent = name;
   item.querySelector(".gift-for").textContent = recipient;
   return item;
+}
+
+// A random open wish is featured at the top of the wish lists page and
+// changes every 10 seconds.
+const SPOTLIGHT_SECONDS = 10;
+
+function showSpotlight(openLists) {
+  const grid = document.getElementById("wish-lists");
+  if (!grid || openLists.length === 0) return;
+
+  const spot = document.createElement("section");
+  spot.className = "spotlight";
+  spot.setAttribute("aria-label", "A wish waiting for a Santa");
+  spot.innerHTML = `
+    <span class="eyebrow">A wish waiting for a Santa</span>
+    <div class="spotlight-card">
+      <div class="spotlight-emoji" aria-hidden="true"></div>
+      <div class="spotlight-words">
+        <p class="spotlight-quote"></p>
+        <p class="spotlight-who"></p>
+      </div>
+      <a class="button spotlight-link" target="_blank" rel="noopener">Be their Santa</a>
+    </div>
+    <div class="spotlight-timer" aria-hidden="true"><span></span></div>`;
+  grid.before(spot);
+
+  const card = spot.querySelector(".spotlight-card");
+  const timer = spot.querySelector(".spotlight-timer span");
+  let current = -1;
+
+  const show = () => {
+    let next = Math.floor(Math.random() * openLists.length);
+    if (openLists.length > 1 && next === current) next = (next + 1) % openLists.length;
+    current = next;
+    const list = openLists[current];
+
+    card.classList.remove("is-in");
+    void card.offsetWidth; // restart the fade
+    spot.querySelector(".spotlight-emoji").textContent = list.emoji || "🎁";
+    spot.querySelector(".spotlight-quote").textContent = `\u201c${list.about}\u201d`;
+    spot.querySelector(".spotlight-who").textContent = list.title;
+    spot.querySelector(".spotlight-link").href = list.link;
+    card.classList.add("is-in");
+
+    timer.style.animation = "none";
+    void timer.offsetWidth; // restart the countdown bar
+    timer.style.animation = "";
+  };
+
+  timer.style.setProperty("--spotlight-seconds", `${SPOTLIGHT_SECONDS}s`);
+  show();
+  if (openLists.length > 1) setInterval(show, SPOTLIGHT_SECONDS * 1000);
 }
