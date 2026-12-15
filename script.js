@@ -219,7 +219,8 @@ function showSpotlight(openLists) {
       <a class="button spotlight-link" target="_blank" rel="noopener">Be their Santa</a>
     </div>
     <div class="spotlight-timer" aria-hidden="true"><span></span></div>`;
-  grid.before(spot);
+  // The featured wish sits above the matched gift lists, which sit right above the named lists.
+  (document.getElementById("matched") || grid).before(spot);
 
   const card = spot.querySelector(".spotlight-card");
   const timer = spot.querySelector(".spotlight-timer span");
