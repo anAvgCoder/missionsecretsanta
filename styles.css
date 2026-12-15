@@ -1014,3 +1014,22 @@ body.fit .footer .wrap {
     animation: none;
   }
 }
+
+/* ---------- Matched gifts ---------- */
+
+.matched {
+  margin-top: 64px;
+  padding-top: 36px;
+  border-top: 2px solid var(--ink);
+  scroll-margin-top: 24px;
+}
+
+.matched h2 {
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+}
+
+.matched-lede {
+  max-width: var(--measure);
+  margin: 12px 0 28px;
+  color: var(--ink-soft);
+}
