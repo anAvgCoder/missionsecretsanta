@@ -4,6 +4,10 @@
 # Price is the regular (not sale) price, rounded up to the next dollar for tax.
 # RAISED in script.js is the total of these prices.
 
+assets/gifts/razor-scooter.webp|Razor A Scooter|Boy, Age 12|45
+assets/gifts/elf-skincare-set.webp|e.l.f. SKIN Holy Hydration! Mini Kit|Girl, Age 16|20
+assets/gifts/picasso-tiles.webp|PicassoTiles 60-Piece Magnetic Tiles|Matched gifts, ages 0–5|21
+assets/gifts/journal.webp|CAGIE Thick Journal|Matched gifts, ages 12–17|17
 assets/gifts/spidey-vehicle.webp|Spidey and His Amazing Friends Vehicle|Boy, Age 5|32
 assets/gifts/barbie-care-bears.webp|Barbie Cutie Reveal Care Bears Doll|Girl, Age 5|27
 assets/gifts/race-track.webp|Race Track Car Set|Boy, Age 6|32
