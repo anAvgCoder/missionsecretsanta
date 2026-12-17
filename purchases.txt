@@ -1,9 +1,15 @@
 # Gifts that have been bought, newest first. One per line:
 #   picture | gift | who it's for | price
 # Pictures go in assets/gifts/. The home page shows these drifting down the left side.
-# Price is the regular (not sale) price, rounded up to the next dollar for tax.
+# Price is the regular (not sale or discounted) price, rounded up to the next dollar for tax.
 # RAISED in script.js is the total of these prices.
 
+assets/gifts/light-up-soccer-ball.webp|Light-Up Soccer Ball|Boy, Age 16|38
+assets/gifts/starbucks-card.webp|Starbucks Gift Card|Girl, Age 17|25
+assets/gifts/dash-waffle-maker.webp|Dash Mini Waffle Maker|Girl, Age 13|13
+assets/gifts/neo-brite-charms.webp|Make It Real Neo-Brite Chains and Charms|Girl, Age 10|12
+assets/gifts/squishmallows-4pack.webp|Squishmallows Original 4-Pack|Girl, Age 8|15
+assets/gifts/colored-pencils.webp|KALOUR 72 Colored Pencils|Girl, Age 8|15
 assets/gifts/razor-scooter.webp|Razor A Scooter|Boy, Age 12|45
 assets/gifts/elf-skincare-set.webp|e.l.f. SKIN Holy Hydration! Mini Kit|Girl, Age 16|20
 assets/gifts/picasso-tiles.webp|PicassoTiles 60-Piece Magnetic Tiles|Matched gifts, ages 0–5|21

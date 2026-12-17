@@ -1,6 +1,6 @@
 // ---- Fundraising progress: update these two numbers as donations come in ----
 const GOAL = 1000;
-const RAISED = 724; // total of the prices in purchases.txt
+const RAISED = 842; // total of the prices in purchases.txt
 
 // How many kids the Mission gave us. Until children.txt has this many lists,
 // the wish-list page shows a "more lists are on the way" note.
