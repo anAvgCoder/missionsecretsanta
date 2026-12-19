@@ -4,6 +4,14 @@
 # Price is the regular (not sale or discounted) price, rounded up to the next dollar for tax.
 # RAISED in script.js is the total of these prices.
 
+assets/gifts/soundcore-p30i-earbuds.webp|Soundcore P30i Wireless Earbuds|Matched gifts, ages 12–17|50
+assets/gifts/keychain-camera.webp|Mini Keychain Digital Camera|Girl, Age 15|43
+assets/gifts/owala-freesip.webp|Owala FreeSip Water Bottle|Girl, Age 14|30
+assets/gifts/sony-ch530-headphones.webp|Sony WH-CH530 Wireless Headphones|Boy, Age 14|70
+assets/gifts/jbl-go4-speaker.webp|JBL Go 4 Bluetooth Speaker|Boy, Age 15|50
+assets/gifts/bedsure-sherpa-blanket.webp|Bedsure Sherpa Fleece Blanket|Boy, Age 13|53
+assets/gifts/soundcore-q20i-headphones.webp|Soundcore Q20i Wireless Headphones|Boy, Age 17|70
+assets/gifts/lighted-makeup-mirror.webp|Lighted Makeup Mirror|Girl, Age 16|28
 assets/gifts/light-up-soccer-ball.webp|Light-Up Soccer Ball|Boy, Age 16|38
 assets/gifts/starbucks-card.webp|Starbucks Gift Card|Girl, Age 17|25
 assets/gifts/dash-waffle-maker.webp|Dash Mini Waffle Maker|Girl, Age 13|13
