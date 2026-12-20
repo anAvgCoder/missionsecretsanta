@@ -4,6 +4,13 @@
 # Price is the regular (not sale or discounted) price, rounded up to the next dollar for tax.
 # RAISED in script.js is the total of these prices.
 
+assets/gifts/leapfrog-my-pal-scout.webp|LeapFrog My Pal Scout|Matched gifts, ages 0–5|24
+assets/gifts/melissa-doug-shape-sorter.webp|Melissa & Doug K's Kids Shape Sorter|Matched gifts, ages 0–5|31
+assets/gifts/green-toys-dump-truck.webp|Green Toys Dump Truck|Matched gifts, ages 0–5|25
+assets/gifts/baba-orchard-squish.webp|Baba Orchard Scented Squishy Blind Box|Boy, Age 8|15
+assets/gifts/bedsure-sherpa-blanket-matched.webp|Bedsure Sherpa Fleece Blanket|Matched gifts, ages 12–17|35
+assets/gifts/kalour-sketch-kit.webp|KALOUR 83-Piece Sketching Kit|Matched gifts, ages 12–17|22
+assets/gifts/exploding-kittens.webp|Exploding Kittens: The Board Game|Matched gifts, ages 12–17|25
 assets/gifts/soundcore-p30i-earbuds.webp|Soundcore P30i Wireless Earbuds|Matched gifts, ages 12–17|50
 assets/gifts/keychain-camera.webp|Mini Keychain Digital Camera|Girl, Age 15|43
 assets/gifts/owala-freesip.webp|Owala FreeSip Water Bottle|Girl, Age 14|30
