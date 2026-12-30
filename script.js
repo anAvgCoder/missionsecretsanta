@@ -1,6 +1,6 @@
-// ---- Fundraising progress: update these two numbers as donations come in ----
-const GOAL = 1000;
-const RAISED = 1413; // total of the prices in purchases.txt
+// What was given through Mission Secret Santa last Christmas (2025), added to this
+// year's total for the "over the last two Christmases" figure on the mission page.
+const LAST_YEAR_TOTAL = 1372;
 
 // How many kids the Mission gave us. Until children.txt has this many lists,
 // the wish-list page shows a "more lists are on the way" note.
@@ -8,8 +8,8 @@ const EXPECTED_LISTS = 50;
 
 document.addEventListener("DOMContentLoaded", () => {
   hangPresent();
-  showProgress();
   loadWishLists();
+  showTotals();
 });
 
 // A little wrapped present hanging from a string on the right side of every page.
@@ -46,18 +46,38 @@ function hangPresent() {
   document.body.appendChild(present);
 }
 
-function showProgress() {
-  const box = document.querySelector("[data-progress]");
-  if (!box) return;
+// Totals come straight from the data files: money and gift count from purchases.txt,
+// sponsored wish lists from children.txt.
+function readLines(file) {
+  return fetch(file, { cache: "no-cache" })
+    .then((response) => (response.ok ? response.text() : ""))
+    .catch(() => "")
+    .then((text) =>
+      text
+        .split(/\r?\n/)
+        .map((line) => line.trim())
+        .filter((line) => line && !line.startsWith("#") && line.includes("|"))
+        .map((line) => line.split("|").map((part) => part.trim()))
+    );
+}
 
+function showTotals() {
+  if (!document.querySelector("[data-total-money], [data-total-gifts], [data-total-lists], [data-total-alltime]")) return;
   const money = (n) => "$" + n.toLocaleString("en-US");
-  box.querySelector("[data-raised]").textContent = money(RAISED);
-  box.querySelector("[data-goal]").textContent = money(GOAL);
+  const fill = (selector, value) =>
+    document.querySelectorAll(selector).forEach((el) => (el.textContent = value));
 
-  const percent = Math.min(RAISED / GOAL, 1) * 100;
-  // Let the bar animate in from zero.
-  requestAnimationFrame(() => {
-    box.querySelector("[data-fill]").style.width = `${percent}%`;
+  readLines("purchases.txt").then((gifts) => {
+    if (gifts.length === 0) return;
+    const total = gifts.reduce((sum, parts) => sum + (parseFloat(parts[3]) || 0), 0);
+    fill("[data-total-money]", money(total));
+    fill("[data-total-gifts]", gifts.length);
+    fill("[data-total-alltime]", money(total + LAST_YEAR_TOTAL));
+  });
+
+  readLines("children.txt").then((lists) => {
+    const sponsored = lists.filter((parts) => (parts[4] || "").toLowerCase() === "purchased").length;
+    if (sponsored) fill("[data-total-lists]", sponsored);
   });
 }
 
@@ -136,50 +156,20 @@ function renderList({ emoji, title, about, link, open }) {
   return item;
 }
 
-// Gifts that have been bought drift down the left side of the home page.
-// They come from purchases.txt, one per line:
-//   picture | gift | who it's for
+// Every gift that was bought is shown in a grid on the home page.
+// Gifts come from purchases.txt, one per line:
+//   picture | gift | who it's for | price
 document.addEventListener("DOMContentLoaded", showGifted);
 
 function showGifted() {
-  if (!document.querySelector(".home")) return;
+  const grid = document.querySelector("[data-gift-grid]");
+  if (!grid) return;
 
-  fetch("purchases.txt", { cache: "no-cache" })
-    .then((response) => (response.ok ? response.text() : ""))
-    .catch(() => "")
-    .then((text) => {
-      const gifts = text
-        .split(/\r?\n/)
-        .map((line) => line.trim())
-        .filter((line) => line && !line.startsWith("#") && line.includes("|"))
-        .map((line) => {
-          const [picture = "", name = "", recipient = ""] = line.split("|").map((part) => part.trim());
-          return { picture, name, recipient };
-        });
-      if (gifts.length === 0) return;
-
-      const rail = document.createElement("aside");
-      rail.className = "gifted";
-      rail.setAttribute("aria-label", "Recently gifted");
-      rail.innerHTML = `
-        <p class="gifted-title">Recently gifted</p>
-        <p class="gifted-note">New purchases may take a little while to show up here.</p>
-        <div class="gifted-window"><div class="gifted-track"></div></div>`;
-
-      // Repeat the gifts so one loop is taller than the window, then stack two
-      // copies of that loop. The track slides down by one copy and starts over.
-      const loop = [];
-      while (loop.length < 6) loop.push(...gifts);
-      const track = rail.querySelector(".gifted-track");
-      [...loop, ...loop].forEach((gift, i) => {
-        const card = renderGift(gift);
-        if (i >= gifts.length) card.setAttribute("aria-hidden", "true");
-        track.appendChild(card);
-      });
-      track.style.setProperty("--gifted-duration", `${loop.length * 6}s`);
-
-      document.body.appendChild(rail);
-    });
+  readLines("purchases.txt").then((gifts) => {
+    gifts.forEach(([picture = "", name = "", recipient = ""]) =>
+      grid.appendChild(renderGift({ picture, name, recipient }))
+    );
+  });
 }
 
 function renderGift({ picture, name, recipient }) {

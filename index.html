@@ -4,15 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Mission Secret Santa</title>
-  <meta name="description" content="Be a Secret Santa for a child at Boise Rescue Mission's City Light shelter. Pick an Amazon wish list and the gift ships straight to the Mission." />
+  <meta name="description" content="Thank you for being a Secret Santa for the kids at Boise Rescue Mission's City Light shelter. See every gift given for Christmas 2026." />
   <link rel="icon" href="favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Libre+Franklin:wght@400;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261215" />
-  <script src="script.js?v=20261220" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261229" />
+  <script src="script.js?v=20261229" defer></script>
 </head>
-<body class="fit">
+<body>
   <header class="masthead">
     <div class="wrap">
       <a href="index.html" class="wordmark" aria-current="page">Mission <span>Secret Santa</span></a>
@@ -24,35 +24,23 @@
   </header>
 
   <main>
-    <div class="wrap home">
+    <div class="wrap home home-closed">
       <span class="eyebrow">Boise · Christmas 2026</span>
-      <h1 class="home-title">Mission <em>Secret Santa</em></h1>
+      <h1 class="home-title">Thank you, <em>Secret Santas</em></h1>
       <p class="home-sub">
-        Christmas presents for the kids at City Light shelter, one Amazon wish list at a time.
+        The wish lists are closed for this year. Here’s every gift you sent to the kids at
+        City Light shelter.
       </p>
 
-      <div class="choices">
-        <a class="choice" href="donate.html">
-          <img src="assets/bag-donate.png" alt="" />
-          <span class="choice-title">Donate</span>
-          <span class="choice-sub">Make one kid’s Christmas wish come true</span>
-        </a>
-        <a class="choice" href="mission.html">
-          <img src="assets/bag-mission.png" alt="" />
-          <span class="choice-title">Our Mission</span>
-          <span class="choice-sub">How it works, and what you did last year</span>
-        </a>
+      <div class="totals" aria-label="This year’s totals">
+        <div><strong data-total-money>$1,413</strong><span>given</span></div>
+        <div><strong data-total-gifts>45</strong><span>gifts sent</span></div>
+        <div><strong data-total-lists>36</strong><span>wish lists sponsored</span></div>
       </div>
 
-      <div class="progress" data-progress>
-        <div class="progress-label">
-          <strong data-raised>$0</strong>
-          <span>raised of our <span data-goal>$1,000</span> goal</span>
-        </div>
-        <div class="progress-track">
-          <div class="progress-fill" data-fill></div>
-        </div>
-      </div>
+      <div class="gift-grid" data-gift-grid aria-label="Gifts you gave"></div>
+
+      <a class="button" href="mission.html">Our mission</a>
     </div>
   </main>
 

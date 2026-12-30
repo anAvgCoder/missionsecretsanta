@@ -1092,3 +1092,64 @@ body.fit .footer .wrap {
     gap: 10px;
   }
 }
+
+/* ---------- Closed for the year: thank-you home page ---------- */
+
+.home-closed {
+  padding-top: clamp(40px, 7vh, 72px);
+  padding-bottom: 64px;
+}
+
+.totals {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 18px clamp(24px, 5vw, 56px);
+  margin: clamp(24px, 4vh, 36px) auto clamp(28px, 5vh, 44px);
+}
+
+.totals div {
+  min-width: 130px;
+  padding-top: 10px;
+  border-top: 2px solid var(--ink);
+}
+
+.totals strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: 2.2rem;
+  font-weight: 500;
+  line-height: 1.05;
+  color: var(--ink);
+}
+
+.totals span {
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.gift-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 16px;
+  margin-bottom: 40px;
+  text-align: left;
+}
+
+.gift-grid .gift {
+  padding-bottom: 0;
+}
+
+.gift-grid .gift-card {
+  height: 100%;
+}
+
+.page-head .button {
+  margin-top: 20px;
+}
+
+/* Newer gift pictures have a taller "Purchased" bar, so the ribbon is a bit taller here. */
+.gift-grid .gift-pic::after {
+  top: 33%;
+  height: 34%;
+}
